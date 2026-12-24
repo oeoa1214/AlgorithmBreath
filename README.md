@@ -11,6 +11,7 @@ C언어 알고리즘 구현 기록
 | 제5형 | [연결 리스트 삭제](AlgorithmBreath_005.c) |
 | 제6형 | [연결 리스트 역순](AlgorithmBreath_006.c) |
 | 제8형 | [원형 연결 리스트의 효율적 삽입](AlgorithmBreath_008.c) |
+| 제8형·개 | [이중 포인터 원형 리스트 삽입](AlgorithmBreath_008_2.c) |
 
 ## 제6형: 연결 리스트 역순
 
