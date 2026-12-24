@@ -1,0 +1,21 @@
+# 알고리즘의 호흡 (AlgorithmBreath)
+
+C언어 알고리즘 구현 기록
+
+| 형 | 알고리즘 |
+| --- | --- |
+| 제1형 | [선형 순회 조건부 누적](AlgorithmBreath_001.c) |
+| 제2형 | [노드 생성](AlgorithmBreath_002.c) |
+| 제3형 | [연결 리스트 추가](AlgorithmBreath_003.c) |
+| 제4형 | [연결 리스트 삽입](AlgorithmBreath_004.c) |
+| 제5형 | [연결 리스트 삭제](AlgorithmBreath_005.c) |
+| 제6형 | [연결 리스트 역순](AlgorithmBreath_006.c) |
+
+## 제6형: 연결 리스트 역순
+
+![포인터 p, q, r의 이동과 연결 리스트 역순 과정](AlgorithmBreath_006.svg)
+
+더미 헤드가 존재한다고 가정한다. 반복 중에는 head의 링크가 원래 첫 노드를 가리키며, 마지막에 `head->link = q`로 갱신한다.
+
+- 시간복잡도: Θ(n)
+- 추가 공간복잡도: O(1)
