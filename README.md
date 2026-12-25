@@ -10,11 +10,14 @@ C언어 알고리즘 구현 기록
 | 제4형 | [연결 리스트 삽입](AlgorithmBreath_004.c) |
 | 제5형 | [연결 리스트 삭제](AlgorithmBreath_005.c) |
 | 제6형 | [연결 리스트 역순](AlgorithmBreath_006.c) |
+| 제7형 | [원형 연결 리스트 탐색](AlgorithmBreath_007.c) |
 | 제8형 | [원형 연결 리스트의 효율적 삽입](AlgorithmBreath_008.c) |
 | 제8형·개 | [이중 포인터 원형 리스트 삽입](AlgorithmBreath_008_2.c) |
 | 제9형 | [정렬된 연결 리스트 병합](AlgorithmBreath_009.c) |
 | 제10형 | [투 포인터 탐색 (뒤에서 k번째 노드)](AlgorithmBreath_010.c) |
 | 제11형 | [이중 연결 리스트 삽입과 삭제](AlgorithmBreath_011.c) |
+| 제12형 | [짝수 번째 노드 삭제](AlgorithmBreath_012.c) |
+| 제12형·개 | [두 칸씩 이동하는 삭제](AlgorithmBreath_012_2.c) |
 | 제13형 | [연결 리스트 교집합](AlgorithmBreath_013.c) |
 | 제14형 | [Floyd 사이클 탐지](AlgorithmBreath_014.c) |
 
