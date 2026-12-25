@@ -15,6 +15,7 @@ C언어 알고리즘 구현 기록
 | 제9형 | [정렬된 연결 리스트 병합](AlgorithmBreath_009.c) |
 | 제10형 | [투 포인터 탐색 (뒤에서 k번째 노드)](AlgorithmBreath_010.c) |
 | 제11형 | [이중 연결 리스트 삽입과 삭제](AlgorithmBreath_011.c) |
+| 제13형 | [연결 리스트 교집합](AlgorithmBreath_013.c) |
 
 ## 제6형: 연결 리스트 역순
 
