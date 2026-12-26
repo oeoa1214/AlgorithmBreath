@@ -20,6 +20,7 @@ C언어 알고리즘 구현 기록
 | 제12형·개 | [두 칸씩 이동하는 삭제](AlgorithmBreath_012_2.c) |
 | 제13형 | [연결 리스트 교집합](AlgorithmBreath_013.c) |
 | 제14형 | [Floyd 사이클 탐지](AlgorithmBreath_014.c) |
+| 제15형 | [포인터 기반 배열 스택](AlgorithmBreath_015.c) |
 
 ## 제6형: 연결 리스트 역순
 
